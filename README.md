@@ -1,7 +1,7 @@
 🔍 LOST & FOUND PORTAL
 
 A Smart Digital Campus Lost & Found Management System
-![Lost and Found Dashboard](readme-preview.png)
+![Lost and Found Dashboard](file_0000000055f0920bbb399547957205c6.jpg)
 
 <p align="center">
   **REPORT • SEARCH • RECONNECT**
